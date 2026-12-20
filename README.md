@@ -1,26 +1,32 @@
 # React Dashboard UI - Practice Project
 
-> Practice / academic learning project. Built to learn React components and dashboard layout; not production software.
+> Academic / practice project for learning React components and dashboard layout. Not production software.
+
+## Overview
+A dashboard interface starter with KPI stat cards and a reusable component structure, using sample data that can later be replaced by API responses.
 
 ## Problem
-Practising how dashboards present KPIs, tables and charts clearly.
+Admin dashboards must present key numbers clearly at a glance. This project practises component design, layout and data-driven rendering in React.
 
 ## Features
-- Sidebar and top-bar layout
-- KPI stat cards (users, revenue, orders, alerts)
-- Recent activity table
-- Reusable Card and StatCard components
+- Sidebar and top-bar layout concept
+- KPI stat cards (users, orders, revenue, alerts)
+- Reusable StatCard component rendered from a data array
+- Recent-activity section concept
+- Responsive grid layout
 
 ## Tech stack
-React, JavaScript, CSS (Vite setup recommended)
+React, JavaScript, CSS, Vite (recommended setup)
 
 ## Architecture
-App.jsx composes Sidebar + Dashboard; Dashboard renders StatCard components from a data array, so real API data can replace the sample data.
+Dashboard.jsx composes StatCard components from a stats array. Keeping data separate from presentation makes it easy to swap sample data for fetch() calls to a FastAPI/Node backend.
 
-## Starter code
-See Dashboard.jsx for the component starter.
+## Setup
+1. Create a Vite React app: npm create vite@latest dashboard -- --template react
+2. Copy Dashboard.jsx into src/ and render it from App.jsx.
+3. Run: npm install, then npm run dev.
 
 ## Future scope
-- Charts library, dark/light toggle
-- Fetch data from a FastAPI backend
-- Routing and authentication pages
+- Charts with Recharts, dark/light theme toggle
+- Live data from a REST API with loading/error states
+- Routing, authentication pages and role-based views
